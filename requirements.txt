@@ -1,11 +1,5 @@
-# Python 3.11 deployment and core pipeline dependencies.
-streamlit==1.39.0
-numpy==1.26.4
-pandas==2.3.3
-scikit-learn==1.9.1
-pyarrow==14.0.2
-plotly>=5.24,<7
-statsmodels==0.14.4
-matplotlib>=3.9,<4
-seaborn>=0.13,<1
-joblib>=1.4,<2
+streamlit
+numpy
+pandas
+scikit-learn
+pyarrow

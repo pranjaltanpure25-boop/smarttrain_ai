@@ -4,3 +4,7 @@ pandas
 scikit-learn
 pyarrow
 plotly
+matplotlib
+scipy
+statsmodels
+pillow

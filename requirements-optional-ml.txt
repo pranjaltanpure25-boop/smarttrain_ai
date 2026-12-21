@@ -1,0 +1,6 @@
+-r requirements.txt
+
+# Optional training integrations; these are not needed to serve the saved
+# Random Forest model or the saved ARIMA/SARIMA holdout forecasts.
+prophet>=1.1,<2
+tensorflow==2.16.2
